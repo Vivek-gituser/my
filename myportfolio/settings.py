@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-h-1zoco818fvgmo-*n1xg7yw7_529j2fz$gf+m@c0y#kpj#5@z'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ["my-portfolio-lg5m.onrender.com"]
 
